@@ -5,3 +5,6 @@ def indentidade():
 
     total = numero_1 + numero_2
     print (total)
+
+
+indentidade()

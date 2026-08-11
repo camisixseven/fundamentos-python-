@@ -1,4 +1,4 @@
-def indentidade():
+def identidade():
     numero = int(input("Digite um número: "))
 
     dobro = numero * 2
@@ -7,3 +7,4 @@ def indentidade():
     print(f'o dobro é {dobro}')
     print(f'o triplo é {triplo}')
 
+identidade()

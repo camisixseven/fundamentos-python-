@@ -1,4 +1,4 @@
-def indentidade():
+def identidade():
     base = float(input("Digite a base: "))
     altura = float(input("Digite a altura: "))
 
@@ -6,3 +6,4 @@ def indentidade():
     print(f'a area é {area}')
 
 
+identidade()

@@ -1,5 +1,6 @@
-def indentidade():
+def numeros():
     numero = int(input("Digite um número: "))
+    print(numero)
 
     antecessor = numero - 1
     sucessor = numero + 1
@@ -7,3 +8,5 @@ def indentidade():
 
     print(f"O antecessor de {numero} é {antecessor}")
     print(f"O sucessor de {numero} é {sucessor}")
+
+numeros()
